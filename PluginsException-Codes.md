@@ -1,0 +1,23 @@
+| Plugin-Code | Name                           |
+|-------------|--------------------------------|
+| 1           | UNAUTHORIZED                   |
+| 2           | INVALID_PLUGIN                 |
+| 3           | PLUGIN_PICTURE_NOT_FOUND       |
+| 4           | PLUGIN_BINARY_NOT_FOUND        |
+| 5           | PLUGIN_NOT_FOUND               |
+| 6           | INVALID_PRODUCER_AUTHORIZATION |
+| 7           | NO_PRODUCER_FOUND              |
+| 8           | DESERIALIZATION_FAILURE        |
+| 9           | IN_REVIEW_WITHOUT_BINARIES     |
+| 10          | PLUGIN_REMOVE_NOT_PERMITTED    |
+| 11          | CHANGESET_INVALID              |
+| 12          | INVALID_FILTER                 |
+| 13          | INVALID_ICON                   |
+| 14          | FAILED_STORING_ICON            |
+| 15          | PLUGIN_CONTAINS_BASE64_IMAGE   |
+| 16          | PLUGIN_LOCALE_NOT_FOUND        |
+| 17          | PLUGIN_CONTAINS_INVALID_HTML   |
+| 18          | PLUGIN_CONTAINS_H1_TAGS        |
+| 19          | PLUGIN_CONTAINS_HTTP_SOURCES   |
+| 20          | PLUGIN_GENERATION_NOT_FOUND    |
+| 21          | PLUGIN_GENERATION_NOT_GIVEN    |
