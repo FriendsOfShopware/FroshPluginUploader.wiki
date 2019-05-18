@@ -10,3 +10,7 @@
   * license
   * description
 * Filled changelog for all versions for both languages
+
+## The Resources/store Folder
+
+[See this page for all available files](https://github.com/FriendsOfShopware/FroshPluginUploader/wiki/Resources-store-Folder)
