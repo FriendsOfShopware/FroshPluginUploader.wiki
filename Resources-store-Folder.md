@@ -10,6 +10,8 @@
 
 ## A full example of store.json
 
+[Checkout following page for values](https://github.com/FriendsOfShopware/FroshPluginUploader/wiki/Data-for-store.json)
+
 ```json
 {
 "storeAvailabilities": ["International"],
