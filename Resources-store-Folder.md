@@ -6,3 +6,17 @@
 * [lang]_highlights.txt (e.g de_highlights.txt) for Highlights
 * icon.png for Plugin Icon
 * images/*.(png|jpg|jpeg) will be used for Images. First image will be used as preview image.
+* store.json
+
+## A full example of store.json
+
+```json
+{
+"storeAvailabilities": ["International"],
+"standardLocale": "en_GB",
+"localizations": ["en_GB"],
+"categories": ["Versand"],
+"productType": "extension",
+"responsive": true
+}
+```
