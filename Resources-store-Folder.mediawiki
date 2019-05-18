@@ -20,7 +20,7 @@
 "categories": ["Versand"],
 "productType": "extension",
 "responsive": true,
-"videos": {
+"tags": {
    "en": [
       "test"
    ]
