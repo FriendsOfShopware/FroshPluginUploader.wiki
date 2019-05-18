@@ -19,6 +19,16 @@
 "localizations": ["en_GB"],
 "categories": ["Versand"],
 "productType": "extension",
-"responsive": true
+"responsive": true,
+"videos": {
+   "en": [
+      "test"
+   ]
+},
+"videos": {
+   "en": [
+      "https://youtu.be/in1MLLQsCNI"
+   ]
+}
 }
 ```
