@@ -30,7 +30,7 @@
 | cs_CZ |
 | pt_PT |
 
-## categories
+## categories (you can use up to two)
 
 | Name                        | Description                        |
 |-----------------------------|------------------------------------|
