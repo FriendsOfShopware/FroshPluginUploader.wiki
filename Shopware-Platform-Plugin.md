@@ -11,7 +11,7 @@
   * label
   * description
 * Optional `shopware-max-version` in composer.json extra section
-* Filled changelog for all versions for both languages. [See Tutorial](https://docs.shopware.com/en/shopware-platform-dev-en/internals/plugins/plugin-changelog)
+* Filled changelog for all versions for both languages. [See Tutorial](https://docs.shopware.com/en/shopware-platform-dev-en/references-internals/plugins/plugin-changelog)
 
 ## The Resources/store Folder
 
