@@ -14,7 +14,7 @@
 
 ```json
 {
-"storeAvailabilities": ["International"],
+"storeAvailabilities": ["German", "International"],
 "standardLocale": "en_GB",
 "localizations": ["en_GB"],
 "categories": ["Versand"],
