@@ -44,6 +44,30 @@
         "de": [
             "https://youtu.be/upjjOH02C2g"
         ]
+    },
+    "images": {
+        "nice_english_image.jpg": {
+            "priority": 0,
+            "de": {
+                "activated": false,
+                "preview": false
+            },
+            "en": {
+                "activated": true,
+                "preview": true
+            }
+        },
+        "nice_german_image.jpg": {
+            "priority": 0,
+            "de": {
+                "activated": true,
+                "preview": true
+            },
+            "en": {
+                "activated": false,
+                "preview": false
+            }
+        }
     }
 }
 ```
