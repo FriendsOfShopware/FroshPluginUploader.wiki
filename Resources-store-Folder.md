@@ -12,6 +12,7 @@
 
 [Checkout following page for values](https://github.com/FriendsOfShopware/FroshPluginUploader/wiki/Data-for-store.json)
 
+Optional: `responsive`, `tags`, `videos`, `images`
 ```json
 {
     "storeAvailabilities": [
