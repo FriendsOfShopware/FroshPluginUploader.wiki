@@ -1,7 +1,7 @@
 For the usage of the Uploader, you should consider:
 
 creating a new user: 
-   * giving him full access to plugin manufacturer section
+   * giving him full access to `Manufacturer Area`
    * The user **must be** only in one company
 
 ### Why not the Shopware ID as credentials?
